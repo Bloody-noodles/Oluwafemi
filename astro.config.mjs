@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://oluwafemiwaya.vercel.app',
+  site: 'https://oluwafemi-murex.vercel.app',
   vite: {
     plugins: [tailwindcss()],
   },
